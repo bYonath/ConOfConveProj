@@ -1,4 +1,6 @@
 GameBackground.png
+MenuImageFinal.png
+MenuMusic.mp3
 PlayerPlaceholderSpriteKBNS.png
 PlayerV2.png
 libgdx.png

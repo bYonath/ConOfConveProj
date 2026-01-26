@@ -1,7 +1,9 @@
 d:assets:assets:0:application/unknown:1
-t:assets.txt:assets-24945240f650f8069a39cf30e5ffc94f.txt:346:text/plain:1
+t:assets.txt:assets-78474d389373eb09544da30a5ec681d2.txt:379:text/plain:1
 i:GameBackground.png:GameBackground-80aed3ed9daabab4e9d0b518c621a42e.png:370952:image/png:1
 i:libgdx.png:libgdx-3708f33d27b8977682d1bc8504e6a821.png:2458:image/png:1
+i:MenuImageFinal.png:MenuImageFinal-7721a7b56bcf889510c743b463b484b5.png:68979:image/png:1
+a:MenuMusic.mp3:MenuMusic-4b09f8bdac68c2b41532588c8a011c0e.mp3:5955986:audio/mpeg:1
 i:PlayerPlaceholderSpriteKBNS.png:PlayerPlaceholderSpriteKBNS-556046a5607d91b0d247c4c49ab336ed.png:514:image/png:1
 i:PlayerV2.png:PlayerV2-75821637043f61b6f8821e166b1c403c.png:346:image/png:1
 d:tilesets:tilesets:0:application/unknown:1
