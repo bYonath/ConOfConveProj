@@ -10,8 +10,8 @@ d:tilesets:tilesets:0:application/unknown:1
 b:tilesets/ConundrumsOfConvenienceTilesetV4.tsx:tilesets/ConundrumsOfConvenienceTilesetV4-ede1b1d6ba369c34ad66ddb3d8936e4a.tsx:260:application/unknown:1
 b:tilesets/Level1V2.tmx:tilesets/Level1V2-ddcecfcc30de4a011c0800043861bf62.tmx:8410:application/unknown:1
 b:tilesets/Level2V1.tmx:tilesets/Level2V1-98d70e93945b3d8b0c73395dcaacd10f.tmx:4435:application/unknown:1
-b:tilesets/Level3V1.tmx:tilesets/Level3V1-b381950c89720c791c8235a7d43a93e3.tmx:3475:application/unknown:1
-b:tilesets/Level4V1.tmx:tilesets/Level4V1-4c606f1c47b3cd8727ac9a86c8c4608d.tmx:3500:application/unknown:1
+b:tilesets/Level3V1.tmx:tilesets/Level3V1-0d8eb7d0555a8193d34e8a00d98f8b67.tmx:4778:application/unknown:1
+b:tilesets/Level4V1.tmx:tilesets/Level4V1-12e800fb45257d11c78d837dd57e24c5.tmx:4884:application/unknown:1
 i:tilesets/TilesetV2.png:tilesets/TilesetV2-8492e8a5579c038c0a85913485520f63.png:5422:image/png:1
 d:ui:ui:0:application/unknown:1
 t:ui/font-list.fnt:ui/font-list-e0653fce5848e92b65f17f06365978dc.fnt:21142:application/unknown:1
